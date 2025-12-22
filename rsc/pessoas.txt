@@ -6,5 +6,5 @@ felipe , 4000 , 500
 Arthur , 10000 , 20
 Carlos , 1000 , 20
 Morgana , 0 , 2
-
 JORGE , 200 , 0
+Betania , 5000 , 200

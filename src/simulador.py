@@ -29,7 +29,7 @@ def simular_gastos(pessoa,gastos):
     if pessoa.conta_corrente > 0:
         pessoa.conta_corrente  = pessoa.conta_corrente  - transporte
     else:
-        pessoa.conta_corrente  = pessoa.conta_corrente  - gastos["transporte"[0]]
+        pessoa.conta_corrente  = pessoa.conta_corrente  - gastos["transporte"][0]
 
     educacao = max(gastos["educacao"][0] , gastos["educacao"][1] * pessoa.salario)
 

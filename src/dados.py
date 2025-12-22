@@ -8,8 +8,6 @@ from pessoa import Pessoa
 
 def carregar_dados_pessoas(pessoas, endereço_arquivo):
 
-    #pasta, nome, extensão_arquivo = endereço_arquivo.split(";")
-
     with open (f"{endereço_arquivo}","r", encoding ="utf-8") as arquivo:
         linhas = arquivo.readlines()
         for linha in linhas:
